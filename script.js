@@ -1,43 +1,61 @@
-document.addEventListener('DOMContentLoaded', () => {
-    const navToggle = document.querySelector('.nav-toggle');
-    const navLinks = document.querySelector('.nav-links');
-    const navAnchors = document.querySelectorAll('.nav-links a');
-    const exploreButtons = document.querySelectorAll('.btn-outline');
-    const closeButtons = document.querySelectorAll('.close');
+// Modal functionality
+const modals = document.querySelectorAll('.modal');
+const exploreButtons = document.querySelectorAll('.btn-explore');
+const closeButtons = document.querySelectorAll('.close');
 
-    if (navToggle && navLinks) {
-        navToggle.addEventListener('click', () => {
-            navLinks.classList.toggle('open');
-        });
+let activeTrigger = null;
 
-        navAnchors.forEach(link => {
-            link.addEventListener('click', () => {
-                navLinks.classList.remove('open');
-            });
-        });
+function openModal(modal, triggerButton) {
+    if (!modal) return;
+    modal.style.display = 'flex';
+    if (triggerButton) {
+        triggerButton.setAttribute('aria-expanded', 'true');
+        activeTrigger = triggerButton;
     }
+}
 
-    exploreButtons.forEach(button => {
-        const modalId = button.dataset.modal;
+function closeModal(modal) {
+    if (!modal) return;
+    modal.style.display = 'none';
+    if (activeTrigger) {
+        activeTrigger.setAttribute('aria-expanded', 'false');
+        activeTrigger.focus();
+        activeTrigger = null;
+    }
+}
+
+// Initialize aria-expanded on modal trigger buttons
+exploreButtons.forEach(button => {
+    button.setAttribute('aria-expanded', 'false');
+    button.addEventListener('click', () => {
+        const modalId = button.getAttribute('data-modal');
         const modal = document.getElementById(modalId);
-        if (!modal) return;
-        button.addEventListener('click', () => {
-            modal.style.display = 'flex';
-        });
+        openModal(modal, button);
     });
+});
 
-    closeButtons.forEach(button => {
-        button.addEventListener('click', () => {
-            const modal = button.closest('.modal');
-            if (modal) {
-                modal.style.display = 'none';
+// Close modal on close button click
+closeButtons.forEach(button => {
+    button.addEventListener('click', () => {
+        const modal = button.closest('.modal');
+        closeModal(modal);
+    });
+});
+
+// Close modal when clicking outside
+window.addEventListener('click', (event) => {
+    if (event.target.classList.contains('modal')) {
+        closeModal(event.target);
+    }
+});
+
+// Close open modal on Escape key
+document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape') {
+        modals.forEach(modal => {
+            if (modal.style.display === 'flex') {
+                closeModal(modal);
             }
         });
-    });
-
-    window.addEventListener('click', (event) => {
-        if (event.target.classList.contains('modal')) {
-            event.target.style.display = 'none';
-        }
-    });
+    }
 });
