@@ -184,4 +184,19 @@
 
         revealEls.forEach(el => observer.observe(el));
     }
+
+    // 8. Clean Anchor Navigation (prevent stale URL hashes)
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', (event) => {
+            const targetId = anchor.getAttribute('href');
+            if (!targetId || targetId === '#') return;
+            const targetEl = document.querySelector(targetId);
+            if (!targetEl) return;
+            event.preventDefault();
+            targetEl.scrollIntoView({ behavior: prefersReducedMotion ? 'auto' : 'smooth' });
+            if (window.location.hash) {
+                history.replaceState(null, '', window.location.pathname + window.location.search);
+            }
+        });
+    });
 })();
