@@ -3,455 +3,662 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Deekshith K B | Junior Developer at SabbPe</title>
-    <meta name="description" content="Portfolio of Deekshith K B, Junior Developer at SabbPe (Bengaluru) and B.Tech CSE graduate from GITAM University, specializing in backend, payment systems, full-stack, and AI development.">
-    <link rel="stylesheet" href="style.css">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <title>Deekshith K B — Junior Developer @ SabbPe | Backend, Payments &amp; Full-Stack</title>
+    <meta name="description" content="Portfolio of Deekshith K B, Junior Developer at SabbPe (Bengaluru) and B.Tech CSE graduate from GITAM University (2022–2026). Building backend, payment, full-stack, and AI systems.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <!-- Navigation -->
-    <nav id="navbar" class="navbar" aria-label="Primary Navigation">
-      <div class="container">
-        <a class="navbar-brand" href="#" aria-label="Deekshith K B Home">
-          <span class="brand-highlight">DEEKSHITH K B</span>
-        </a>
-        <ul class="nav-links">
-          <li><a href="#Objective">About</a></li>
-          <li><a href="#education">Education</a></li>
-          <li><a href="#skills">Skills</a></li>
-          <li><a href="#projects">Projects</a></li>
-          <li><a href="#experience">Experience</a></li>
-          <li><a href="#achievements">Achievements</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
-      </div>
-    </nav>
+    <!-- Sticky Header -->
+    <header class="site-header" id="top">
+        <div class="container header-inner">
+            <a href="#top" class="brand" aria-label="Deekshith K B Home">
+                <span class="brand-dot" aria-hidden="true"></span>
+                <span class="brand-name">Deekshith K B</span>
+            </a>
 
-    <!-- Hero Section -->
-    <header class="hero">
-        <div class="container">
-            <img src="assets/images/profile.jpg" alt="Portrait of Deekshith K B, Junior Developer at SabbPe" class="profile-img">
-            <p class="hero-eyebrow">Junior Developer @ SabbPe · Bengaluru</p>
-            <h1>DEEKSHITH K B</h1>
-            <p class="hero-subtitle">Backend, Payment Systems &amp; Full-Stack Developer | B.Tech CSE (GITAM University, 2022–2026)</p>
-            <div class="hero-pills">
-                <span class="hero-pill">Java &amp; Spring Boot</span>
-                <span class="hero-pill">REST APIs &amp; MySQL</span>
-                <span class="hero-pill">AI &amp; Full-Stack</span>
-                <span class="hero-pill">600K+ YouTube Subscribers</span>
+            <div class="live-clock" aria-label="Current local time in Bengaluru">
+                <i class="fa-regular fa-clock" aria-hidden="true"></i>
+                <span>BLR</span>
+                <time id="blr-time">--:--:--</time>
             </div>
-            <div class="social-links">
-                <a href="https://www.linkedin.com/in/deekshith-k-b-b2a40025b/" class="btn btn-linkedin" target="_blank" rel="noopener noreferrer" aria-label="Visit Deekshith K B on LinkedIn">
-                    <i class="fab fa-linkedin" aria-hidden="true"></i> LinkedIn
-                </a>
-                <a href="https://github.com/DEEKSHITH439" class="btn btn-github" target="_blank" rel="noopener noreferrer" aria-label="Visit Deekshith K B on GitHub">
-                    <i class="fab fa-github" aria-hidden="true"></i> GitHub
-                </a>
-            </div>
+
+            <nav class="desktop-nav" aria-label="Primary Navigation">
+                <a href="#work">Work</a>
+                <a href="#story">My Story</a>
+                <a href="#skills">Skills</a>
+                <a href="#achievements">Achievements</a>
+                <a href="#contact" class="nav-cta">Contact</a>
+            </nav>
+
+            <button
+                type="button"
+                class="menu-toggle"
+                id="menu-toggle"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+                aria-controls="mobile-drawer"
+            >
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
         </div>
     </header>
 
-    <!-- About Section -->
-    <section id="Objective" class="section career-objective">
-      <div class="container">
-        <h2><i class="fas fa-bullseye" aria-hidden="true"></i> About Me</h2>
-        <div class="objective-box">
-          <p>
-            I am a <strong>Junior Developer at SabbPe (Bengaluru)</strong> and a <strong>B.Tech Computer Science and Engineering</strong>
-            graduate from <strong>GITAM University (2022–2026)</strong>, focused on building reliable
-            <span class="highlight">backend, payment, and full-stack software systems</span>.
-          </p>
-          <p>
-            With hands-on experience in <strong>Java, Spring Boot, REST APIs, MySQL, and modern web technologies</strong> alongside
-            <strong>AI/ML and cloud platforms</strong>, I enjoy solving real-world engineering challenges and delivering scalable,
-            user-centric solutions.
-          </p>
-        </div>
-      </div>
-    </section>
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+        <nav class="mobile-nav" aria-label="Mobile Navigation">
+            <a href="#work" class="mobile-link">Work</a>
+            <a href="#story" class="mobile-link">My Story</a>
+            <a href="#skills" class="mobile-link">Skills</a>
+            <a href="#achievements" class="mobile-link">Achievements</a>
+            <a href="#contact" class="mobile-link mobile-cta">Contact</a>
+        </nav>
+    </div>
 
-    <!-- Education Section -->
-    <section id="education" class="section education-section">
-      <div class="container">
-        <h2><i class="fas fa-graduation-cap" aria-hidden="true"></i> Education</h2>
-        <div class="timeline">
-          <div class="timeline-item">
-            <div class="timeline-content">
-              <h3>B.Tech in Computer Science and Engineering</h3>
-              <p><strong>GITAM University</strong> | 2022 - 2026</p>
-              <p>Relevant Coursework: Data Structures, DBMS, Web Development, Cloud Computing</p>
-            </div>
-          </div>
-
-          <div class="timeline-item">
-            <div class="timeline-content">
-              <h3>Pre-University (PUC)</h3>
-              <p><strong>KVR Maruti / Deeksha</strong> | 2020 - 2022</p>
-              <p>Percentage: <span class="highlight">84%</span></p>
-            </div>
-          </div>
-
-          <div class="timeline-item">
-            <div class="timeline-content">
-              <h3>Schooling</h3>
-              <p><strong>Sriranga Vidya Mandira</strong> | 2010 - 2020</p>
-              <p>Percentage: <span class="highlight">89%</span></p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Skills Section -->
-    <section id="skills" class="section bg-light">
-        <div class="container">
-            <h2>Skills</h2>
-            <div class="skills-grid">
-                <!-- Programming -->
-                <div class="skill-category">
-                    <h3>Programming</h3>
-                    <div class="skill-items">
-                        <span class="skill-badge"><i class="devicon-java-plain colored" aria-hidden="true"></i> Java</span>
-                        <span class="skill-badge">
-                            <img src="assets/icons/python.svg" alt="Python" class="skill-icon"> Python
-                        </span>
-                        <span class="skill-badge"><i class="devicon-c-plain colored" aria-hidden="true"></i> C</span>
-                        <span class="skill-badge"><i class="devicon-cplusplus-plain colored" aria-hidden="true"></i> C++</span>
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <div class="container hero-grid">
+                <div class="hero-copy reveal">
+                    <div class="role-badge">
+                        <span class="pulse-dot" aria-hidden="true"></span>
+                        Junior Developer @ SabbPe · Bengaluru
+                    </div>
+                    <h1 class="hero-title">
+                        Hi, I'm Deekshith.<br>
+                        Building <span class="gradient-text">backend, payment</span> &amp; full-stack systems.
+                    </h1>
+                    <p class="hero-description">
+                        B.Tech Computer Science &amp; Engineering graduate from <strong>GITAM University (2022–2026)</strong>,
+                        originally from Kittagali, Tumkur district, Karnataka. Currently engineering reliable APIs, payment
+                        workflows, and database-driven services in HSR Layout, Bengaluru — alongside AI &amp; computer vision projects.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#work" class="btn btn-primary">
+                            See my work <i class="fa-solid fa-arrow-down" aria-hidden="true"></i>
+                        </a>
+                        <a href="#contact" class="btn btn-secondary">
+                            Hire me <i class="fa-regular fa-paper-plane" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                    <div class="status-strip" aria-label="Key highlights">
+                        <span class="status-pill"><i class="fa-solid fa-server" aria-hidden="true"></i> Backend &amp; Payments</span>
+                        <span class="status-pill"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i> B.Tech CSE '26</span>
+                        <span class="status-pill"><i class="fa-brands fa-youtube" aria-hidden="true"></i> 600K+ YouTube</span>
                     </div>
                 </div>
 
-                <!-- Web & Backend Development -->
-                <div class="skill-category">
-                    <h3>Web &amp; Backend Development</h3>
-                    <div class="skill-items">
-                        <span class="skill-badge"><i class="devicon-spring-plain colored" aria-hidden="true"></i> Spring Boot</span>
-                        <span class="skill-badge"><i class="fas fa-exchange-alt" aria-hidden="true"></i> REST APIs</span>
-                        <span class="skill-badge"><i class="devicon-html5-plain colored" aria-hidden="true"></i> HTML</span>
-                        <span class="skill-badge"><i class="devicon-css3-plain colored" aria-hidden="true"></i> CSS</span>
-                        <span class="skill-badge"><i class="devicon-javascript-plain colored" aria-hidden="true"></i> JavaScript</span>
-                        <span class="skill-badge"><i class="devicon-react-original colored" aria-hidden="true"></i> React</span>
-                        <span class="skill-badge"><i class="devicon-php-plain colored" aria-hidden="true"></i> PHP (Basic)</span>
+                <!-- Interactive 3D Tilt / Tap-to-Flip Ability Card -->
+                <div class="ability-card-wrap reveal">
+                    <div
+                        class="ability-card"
+                        id="ability-card"
+                        tabindex="0"
+                        role="button"
+                        aria-pressed="false"
+                        aria-label="Interactive developer ability card. Press Enter or tap to flip."
+                    >
+                        <div class="ability-card-inner">
+                            <!-- Front Face -->
+                            <div class="ability-face ability-front">
+                                <div class="card-top">
+                                    <img
+                                        src="assets/images/profile.jpeg"
+                                        alt="Portrait of Deekshith K B, Junior Developer at SabbPe"
+                                        class="card-avatar"
+                                    >
+                                    <div>
+                                        <h2>Deekshith K B</h2>
+                                        <p class="card-role">Junior Developer @ SabbPe</p>
+                                        <p class="card-loc"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Bengaluru, India</p>
+                                    </div>
+                                </div>
+
+                                <div class="ability-meters">
+                                    <div class="meter-row">
+                                        <div class="meter-label"><span>Backend &amp; APIs</span><span>90%</span></div>
+                                        <div class="meter-track"><div class="meter-fill" style="width: 90%"></div></div>
+                                    </div>
+                                    <div class="meter-row">
+                                        <div class="meter-label"><span>Full-Stack &amp; Web</span><span>85%</span></div>
+                                        <div class="meter-track"><div class="meter-fill" style="width: 85%"></div></div>
+                                    </div>
+                                    <div class="meter-row">
+                                        <div class="meter-label"><span>AI / ML &amp; Data</span><span>82%</span></div>
+                                        <div class="meter-track"><div class="meter-fill" style="width: 82%"></div></div>
+                                    </div>
+                                    <div class="meter-row">
+                                        <div class="meter-label"><span>Cloud &amp; Databases</span><span>86%</span></div>
+                                        <div class="meter-track"><div class="meter-fill" style="width: 86%"></div></div>
+                                    </div>
+                                </div>
+
+                                <div class="card-hint">
+                                    <i class="fa-solid fa-rotate" aria-hidden="true"></i> Tap or click to flip for links
+                                </div>
+                            </div>
+
+                            <!-- Back Face -->
+                            <div class="ability-face ability-back">
+                                <h3>Connect with Deekshith</h3>
+                                <p class="back-sub">Open to backend, payment systems &amp; full-stack engineering opportunities.</p>
+                                <div class="back-links">
+                                    <a href="https://github.com/DEEKSHITH439" target="_blank" rel="noopener noreferrer" class="back-link" aria-label="GitHub profile">
+                                        <i class="fa-brands fa-github" aria-hidden="true"></i>
+                                        <span>github.com/DEEKSHITH439</span>
+                                    </a>
+                                    <a href="https://www.linkedin.com/in/deekshith-k-b-b2a40025b/" target="_blank" rel="noopener noreferrer" class="back-link" aria-label="LinkedIn profile">
+                                        <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
+                                        <span>linkedin.com/in/deekshith-k-b</span>
+                                    </a>
+                                    <a href="mailto:deekshithdeekshith439@gmail.com" class="back-link" aria-label="Email Deekshith">
+                                        <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                                        <span>deekshithdeekshith439@gmail.com</span>
+                                    </a>
+                                </div>
+                                <div class="card-hint">
+                                    <i class="fa-solid fa-rotate-left" aria-hidden="true"></i> Tap or click to flip back
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Work / Projects Section (All 11 GitHub Repositories) -->
+        <section id="work" class="section">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="section-eyebrow">Selected Work</span>
+                    <h2>Projects &amp; Repositories</h2>
+                    <p>All 11 GitHub repositories ordered from flagship AI &amp; dashboard systems to engineering tools and practice utilities.</p>
+                </div>
+
+                <!-- Domain Filter Tabs -->
+                <div class="filter-tabs reveal" role="tablist" aria-label="Filter projects by domain">
+                    <button type="button" class="filter-tab active" data-filter="all" role="tab" aria-selected="true">All (11)</button>
+                    <button type="button" class="filter-tab" data-filter="ai-vision" role="tab" aria-selected="false">AI &amp; Vision</button>
+                    <button type="button" class="filter-tab" data-filter="web-dashboards" role="tab" aria-selected="false">Web &amp; Dashboards</button>
+                    <button type="button" class="filter-tab" data-filter="systems-utilities" role="tab" aria-selected="false">Systems &amp; Utilities</button>
+                </div>
+
+                <!-- Tier 1: Featured Projects -->
+                <div class="tier-block">
+                    <h3 class="tier-heading reveal">Tier 1 — Featured Projects</h3>
+                    <div class="projects-grid featured-grid">
+                        <article class="project-card featured-card reveal" data-category="ai-vision">
+                            <div class="card-meta">
+                                <span class="tier-badge">Featured</span>
+                                <span class="domain-tag">AI &amp; Vision</span>
+                            </div>
+                            <h4>Kavach Vaani</h4>
+                            <p>AI-powered safety and voice-assisted protection system designed for rapid alert &amp; intelligent response.</p>
+                            <div class="tech-tags">
+                                <span>Python</span><span>AI / ML</span><span>Voice</span>
+                            </div>
+                            <div class="card-actions">
+                                <button type="button" class="btn btn-sm btn-primary btn-modal" data-modal="modal-kavach-vaani" aria-label="View details for Kavach Vaani">Details</button>
+                                <a href="https://github.com/DEEKSHITH439/kavach-vaani" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline" aria-label="Open Kavach Vaani on GitHub">
+                                    <i class="fa-brands fa-github" aria-hidden="true"></i> GitHub
+                                </a>
+                            </div>
+                        </article>
+
+                        <article class="project-card featured-card reveal" data-category="ai-vision">
+                            <div class="card-meta">
+                                <span class="tier-badge">Featured</span>
+                                <span class="domain-tag">AI &amp; Vision</span>
+                            </div>
+                            <h4>ReptileGuard</h4>
+                            <p>Computer vision detection system built to identify reptiles in real time and trigger early safety alerts.</p>
+                            <div class="tech-tags">
+                                <span>Python</span><span>OpenCV</span><span>Deep Learning</span>
+                            </div>
+                            <div class="card-actions">
+                                <button type="button" class="btn btn-sm btn-primary btn-modal" data-modal="modal-reptileguard" aria-label="View details for ReptileGuard">Details</button>
+                                <a href="https://github.com/DEEKSHITH439/ReptileGuard" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline" aria-label="Open ReptileGuard on GitHub">
+                                    <i class="fa-brands fa-github" aria-hidden="true"></i> GitHub
+                                </a>
+                            </div>
+                        </article>
+
+                        <article class="project-card featured-card reveal" data-category="ai-vision">
+                            <div class="card-meta">
+                                <span class="tier-badge">Featured</span>
+                                <span class="domain-tag">AI &amp; Vision</span>
+                            </div>
+                            <h4>Real-Time Object Detector</h4>
+                            <p>Live video stream object identification and tracking powered by deep learning, TensorFlow, and OpenCV.</p>
+                            <div class="tech-tags">
+                                <span>TensorFlow</span><span>OpenCV</span><span>YOLO</span>
+                            </div>
+                            <div class="card-actions">
+                                <button type="button" class="btn btn-sm btn-primary btn-modal" data-modal="modal-object-detector" aria-label="View details for Real-Time Object Detector">Details</button>
+                                <a href="https://github.com/DEEKSHITH439/Real-time-obj-det-main" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline" aria-label="Open Real-Time Object Detector on GitHub">
+                                    <i class="fa-brands fa-github" aria-hidden="true"></i> GitHub
+                                </a>
+                            </div>
+                        </article>
+
+                        <article class="project-card featured-card reveal" data-category="web-dashboards">
+                            <div class="card-meta">
+                                <span class="tier-badge">Featured</span>
+                                <span class="domain-tag">Web &amp; Dashboards</span>
+                            </div>
+                            <h4>Fringfacts Dashboard</h4>
+                            <p>Interactive analytics dashboard for exploring structured insights, metrics, and visual reporting.</p>
+                            <div class="tech-tags">
+                                <span>Web</span><span>Dashboard</span><span>Analytics</span>
+                            </div>
+                            <div class="card-actions">
+                                <button type="button" class="btn btn-sm btn-primary btn-modal" data-modal="modal-fringfacts" aria-label="View details for Fringfacts Dashboard">Details</button>
+                                <a href="https://github.com/DEEKSHITH439/-fringfacts-dashboard" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline" aria-label="Open Fringfacts Dashboard on GitHub">
+                                    <i class="fa-brands fa-github" aria-hidden="true"></i> GitHub
+                                </a>
+                            </div>
+                        </article>
                     </div>
                 </div>
 
-                <!-- AI & Data -->
-                <div class="skill-category">
-                    <h3>AI &amp; Data</h3>
-                    <div class="skill-items">
-                        <span class="skill-badge"><i class="devicon-tensorflow-original colored" aria-hidden="true"></i> TensorFlow</span>
-                        <span class="skill-badge"><i class="devicon-opencv-plain colored" aria-hidden="true"></i> OpenCV</span>
-                        <span class="skill-badge">
-                            <img src="assets/icons/tableau.svg" alt="Tableau" class="skill-icon"> Tableau
-                        </span>
-                        <span class="skill-badge">
-                            <img src="assets/icons/powerbi.svg" alt="Power BI" class="skill-icon"> Power BI
-                        </span>
+                <!-- Tier 2: Applied & Engineering Projects -->
+                <div class="tier-block">
+                    <h3 class="tier-heading reveal">Tier 2 — Applied &amp; Engineering Projects</h3>
+                    <div class="projects-grid applied-grid">
+                        <article class="project-card reveal" data-category="systems-utilities">
+                            <div class="card-meta">
+                                <span class="domain-tag">Systems &amp; Utilities</span>
+                            </div>
+                            <h4>Web Testing System</h4>
+                            <p>Automated web testing workflow for validating application behavior, endpoints, and UI reliability.</p>
+                            <div class="card-actions">
+                                <a href="https://github.com/DEEKSHITH439/web-testing-system" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline" aria-label="Open Web Testing System on GitHub">
+                                    <i class="fa-brands fa-github" aria-hidden="true"></i> GitHub
+                                </a>
+                            </div>
+                        </article>
+
+                        <article class="project-card reveal" data-category="systems-utilities">
+                            <div class="card-meta">
+                                <span class="domain-tag">Systems &amp; Utilities</span>
+                            </div>
+                            <h4>ATM Simulator</h4>
+                            <p>Core banking &amp; ATM transaction simulator modeling account balance, deposits, and withdrawals.</p>
+                            <div class="card-actions">
+                                <a href="https://github.com/DEEKSHITH439/ATM-Simulator" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline" aria-label="Open ATM Simulator on GitHub">
+                                    <i class="fa-brands fa-github" aria-hidden="true"></i> GitHub
+                                </a>
+                            </div>
+                        </article>
+
+                        <article class="project-card reveal" data-category="web-dashboards">
+                            <div class="card-meta">
+                                <span class="domain-tag">Web &amp; Dashboards</span>
+                            </div>
+                            <h4>Power BI</h4>
+                            <p>Business intelligence dashboards and data visualizations built with Microsoft Power BI.</p>
+                            <div class="card-actions">
+                                <a href="https://github.com/DEEKSHITH439/power-bi" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline" aria-label="Open Power BI repository on GitHub">
+                                    <i class="fa-brands fa-github" aria-hidden="true"></i> GitHub
+                                </a>
+                            </div>
+                        </article>
+
+                        <article class="project-card reveal" data-category="ai-vision">
+                            <div class="card-meta">
+                                <span class="domain-tag">AI &amp; Vision</span>
+                            </div>
+                            <h4>Invisibility Cloak</h4>
+                            <p>OpenCV color-segmentation computer vision project creating a real-time invisibility cloak effect.</p>
+                            <div class="card-actions">
+                                <a href="https://github.com/DEEKSHITH439/INVISIBILITY-CLOAK" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline" aria-label="Open Invisibility Cloak on GitHub">
+                                    <i class="fa-brands fa-github" aria-hidden="true"></i> GitHub
+                                </a>
+                            </div>
+                        </article>
                     </div>
                 </div>
 
-                <!-- Cloud, Databases & Tools -->
-                <div class="skill-category">
-                    <h3>Cloud, Databases &amp; Tools</h3>
-                    <div class="skill-items">
-                        <span class="skill-badge"><i class="devicon-mysql-plain colored" aria-hidden="true"></i> MySQL</span>
-                        <span class="skill-badge"><i class="devicon-mongodb-plain colored" aria-hidden="true"></i> MongoDB</span>
-                        <span class="skill-badge"><img src="assets/icons/googlecloud.svg" alt="Google Cloud" class="skill-icon"> Google Cloud</span>
-                        <span class="skill-badge"><i class="devicon-amazonwebservices-original colored" aria-hidden="true"></i> AWS</span>
-                        <span class="skill-badge"><i class="devicon-git-plain colored" aria-hidden="true"></i> Git</span>
-                        <span class="skill-badge"><i class="devicon-github-original colored" aria-hidden="true"></i> GitHub</span>
-                        <span class="skill-badge"><i class="devicon-gitlab-plain colored" aria-hidden="true"></i> GitLab</span>
-                        <span class="skill-badge"><img src="assets/icons/figma.svg" alt="Figma" class="skill-icon"> Figma</span>
-                        <span class="skill-badge"><i class="devicon-unity-original colored" aria-hidden="true"></i> Unity Hub</span>
-                        <span class="skill-badge"><img src="assets/icons/msoffice.svg" alt="MS Office" class="skill-icon"> MS Office</span>
+                <!-- Tier 3: Utility & Practice Projects -->
+                <div class="tier-block">
+                    <h3 class="tier-heading reveal">Tier 3 — Utility &amp; Practice Projects</h3>
+                    <div class="projects-grid utility-grid">
+                        <article class="project-card compact-card reveal" data-category="systems-utilities">
+                            <div>
+                                <h4>Treasure Hunt Game (Python)</h4>
+                                <p>Interactive Python console adventure game.</p>
+                            </div>
+                            <a href="https://github.com/DEEKSHITH439/Treasure-Hunt-game-using-python" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline" aria-label="Open Treasure Hunt Game on GitHub">
+                                <i class="fa-brands fa-github" aria-hidden="true"></i> Repo
+                            </a>
+                        </article>
+
+                        <article class="project-card compact-card reveal" data-category="systems-utilities">
+                            <div>
+                                <h4>Unit Converter</h4>
+                                <p>Clean utility for fast unit conversions.</p>
+                            </div>
+                            <a href="https://github.com/DEEKSHITH439/UnitConverter" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline" aria-label="Open Unit Converter on GitHub">
+                                <i class="fa-brands fa-github" aria-hidden="true"></i> Repo
+                            </a>
+                        </article>
+
+                        <article class="project-card compact-card reveal" data-category="web-dashboards">
+                            <div>
+                                <h4>To-Do List</h4>
+                                <p>Lightweight task manager web app.</p>
+                            </div>
+                            <a href="https://github.com/DEEKSHITH439/To-do-list-" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline" aria-label="Open To-Do List on GitHub">
+                                <i class="fa-brands fa-github" aria-hidden="true"></i> Repo
+                            </a>
+                        </article>
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Projects Section -->
-    <section id="projects" class="section">
-        <div class="container">
-            <h2>Projects</h2>
-            <div class="projects-grid">
-                <!-- Real-Time Object Detector -->
-                <div class="project-card">
-                    <h3>Real-Time Object Detector</h3>
-                    <p>Developed a system using computer vision and deep learning for instant object identification and tracking in live video streams.</p>
-                    <button type="button" class="btn-explore" data-modal="object-detector" aria-label="Explore Real-Time Object Detector project details">Explore More</button>
+        <!-- My Story: Chronological Experience & Education Timeline -->
+        <section id="story" class="section section-alt">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="section-eyebrow">My Story</span>
+                    <h2>Experience &amp; Education</h2>
+                    <p>From Kittagali, Tumkur district to engineering backend &amp; payment systems in Bengaluru.</p>
                 </div>
 
-                <!-- Multi-Class Crop Disease Detector -->
-                <div class="project-card">
-                    <h3>Multi-Class Crop Disease Detector</h3>
-                    <p>Developed an AI-based real-time system for detecting and classifying crop diseases using deep learning.</p>
-                    <button type="button" class="btn-explore" data-modal="crop-disease-detector" aria-label="Explore Multi-Class Crop Disease Detector project details">Explore More</button>
-                </div>
+                <div class="timeline">
+                    <div class="timeline-item reveal">
+                        <div class="timeline-dot active-dot" aria-hidden="true"></div>
+                        <div class="timeline-card">
+                            <span class="timeline-date">Present · Bengaluru (HSR Layout)</span>
+                            <h3>Junior Developer — SabbPe</h3>
+                            <p>
+                                Building backend services, payment &amp; payout workflows, REST APIs, and MySQL-backed systems
+                                with Java and Spring Boot while collaborating across full-stack features.
+                            </p>
+                        </div>
+                    </div>
 
-                <!-- Portfolio Website -->
-                <div class="project-card">
-                    <h3>Portfolio Website</h3>
-                    <p>Designed and developed a personal portfolio website to showcase my skills, projects, and achievements.</p>
-                    <button type="button" class="btn-explore" data-modal="portfolio-website" aria-label="Explore Portfolio Website project details">Explore More</button>
-                </div>
-            </div>
-        </div>
-    </section>
+                    <div class="timeline-item reveal">
+                        <div class="timeline-dot" aria-hidden="true"></div>
+                        <div class="timeline-card">
+                            <span class="timeline-date">Oct 2024 – Nov 2024</span>
+                            <h3>AI/ML Intern — IBM SkillsBuild</h3>
+                            <p>
+                                Developed machine learning models for predictive analytics, worked on real-world AI applications,
+                                and strengthened data analysis &amp; ML pipeline skills.
+                            </p>
+                        </div>
+                    </div>
 
-    <!-- Modals for Projects -->
-    <div id="modal-container">
-        <!-- Real-Time Object Detector Modal -->
-        <div id="object-detector" class="modal" role="dialog" aria-modal="true" aria-labelledby="object-detector-title">
-            <div class="modal-content">
-                <button type="button" class="close" aria-label="Close Real-Time Object Detector modal">&times;</button>
-                <h2 id="object-detector-title">Real-Time Object Detector</h2>
-                <img src="assets/images/object-detector.jpg" alt="Real-Time Object Detector project preview" class="modal-image">
-                <p>
-                    Created a real-time object detection system using deep learning. The system is designed for applications in surveillance,
-                    automation, and augmented reality, providing high accuracy and speed in live video processing.
-                </p>
-                <h4>Features:</h4>
-                <ul>
-                    <li>Real-time object tracking</li>
-                    <li>Deep learning-based model</li>
-                    <li>Optimized performance for fast processing</li>
-                    <li>Applicable in surveillance and automation</li>
-                </ul>
-                <h4>Tech Stack:</h4>
-                <ul>
-                    <li>Machine Learning: TensorFlow, OpenCV</li>
-                    <li>Programming: Python</li>
-                    <li>Frameworks: YOLO, Faster R-CNN</li>
-                </ul>
-                <h4>Links:</h4>
-                <a href="https://github.com/DEEKSHITH439/Real-time-obj-det-main" class="btn" target="_blank" rel="noopener noreferrer">GitHub Repository</a>
-            </div>
-        </div>
+                    <div class="timeline-item reveal">
+                        <div class="timeline-dot" aria-hidden="true"></div>
+                        <div class="timeline-card">
+                            <span class="timeline-date">Jan 2024 – Mar 2024</span>
+                            <h3>Android Developer Intern — Google for Developers</h3>
+                            <p>
+                                Completed a 10-week virtual internship under the India Edu Program, building and optimizing
+                                Android applications with Android Studio and Jetpack components.
+                            </p>
+                        </div>
+                    </div>
 
-        <!-- Multi-Class Crop Disease Detector Modal -->
-        <div id="crop-disease-detector" class="modal" role="dialog" aria-modal="true" aria-labelledby="crop-disease-title">
-            <div class="modal-content">
-                <button type="button" class="close" aria-label="Close Multi-Class Crop Disease Detector modal">&times;</button>
-                <h2 id="crop-disease-title">Multi-Class Crop Disease Detector</h2>
-                <img src="assets/images/crop-disease.jpg" alt="Multi-Class Crop Disease Detector project preview" class="modal-image">
-                <p>
-                    Developed an AI-based system for detecting and classifying multiple crop diseases using deep learning and computer vision.
-                    The model was trained on agricultural datasets to enhance precision and ensure real-world applicability.
-                </p>
-                <h4>Features:</h4>
-                <ul>
-                    <li>Real-time disease detection</li>
-                    <li>Deep learning-based classification</li>
-                    <li>Optimized for accuracy and speed</li>
-                    <li>Designed for farmers and researchers</li>
-                </ul>
-                <h4>Tech Stack:</h4>
-                <ul>
-                    <li>Machine Learning: TensorFlow, Keras</li>
-                    <li>Programming: Python</li>
-                    <li>Deployment: Flask, Streamlit</li>
-                </ul>
-                <h4>Links:</h4>
-                <a href="https://github.com/DEEKSHITH439/Crop-Disease-Detector" class="btn" target="_blank" rel="noopener noreferrer">GitHub Repository</a>
-            </div>
-        </div>
+                    <div class="timeline-item reveal">
+                        <div class="timeline-dot" aria-hidden="true"></div>
+                        <div class="timeline-card">
+                            <span class="timeline-date">Sep 2023 – Nov 2023</span>
+                            <h3>Data Engineering Intern — AWS Academy</h3>
+                            <p>
+                                Completed a 10-week virtual internship focused on cloud-based data management, ETL processes,
+                                and data pipelines using AWS services.
+                            </p>
+                        </div>
+                    </div>
 
-        <!-- Portfolio Website Modal -->
-        <div id="portfolio-website" class="modal" role="dialog" aria-modal="true" aria-labelledby="portfolio-website-title">
-            <div class="modal-content">
-                <button type="button" class="close" aria-label="Close Portfolio Website modal">&times;</button>
-                <h2 id="portfolio-website-title">Portfolio Website</h2>
-                <img src="assets/images/portfolio.jpg" alt="Personal Portfolio Website preview" class="modal-image">
-                <p>
-                    Designed and developed a personal portfolio website to showcase my skills, projects, and achievements.
-                    The website is fully responsive and built using HTML, CSS, JavaScript, and Bootstrap.
-                    It includes sections for education, skills, projects, experience, and contact information.
-                </p>
-                <h4>Features:</h4>
-                <ul>
-                    <li>Fully responsive design</li>
-                    <li>Interactive project modals</li>
-                    <li>Clean and modern UI</li>
-                    <li>Integration with Font Awesome and Devicon for icons</li>
-                </ul>
-                <h4>Tech Stack:</h4>
-                <ul>
-                    <li>Frontend: HTML, CSS, JavaScript</li>
-                    <li>Framework: Bootstrap</li>
-                    <li>Icons: Font Awesome, Devicon</li>
-                </ul>
-                <h4>Links:</h4>
-                <a href="https://github.com/DEEKSHITH439/Portfolio" class="btn" target="_blank" rel="noopener noreferrer">GitHub Repository</a>
-            </div>
-        </div>
-    </div>
-
-    <!-- Experience Section -->
-    <section id="experience" class="section bg-light">
-        <div class="container">
-            <h2>Experience &amp; Internships</h2>
-            <div class="internship-grid">
-                <!-- SabbPe – Junior Developer -->
-                <div class="internship-card">
-                    <h3>SabbPe – Junior Developer</h3>
-                    <p>Bengaluru | Present</p>
-                    <button type="button" class="btn-explore" data-modal="sabbpe-experience" aria-label="Explore SabbPe Junior Developer experience">Explore More</button>
-                </div>
-
-                <!-- IBM SkillsBuild – AI/ML Intern -->
-                <div class="internship-card">
-                    <h3>IBM SkillsBuild – AI/ML Intern</h3>
-                    <p>Oct 2024 – Nov 2024</p>
-                    <button type="button" class="btn-explore" data-modal="ibm-internship" aria-label="Explore IBM SkillsBuild AI/ML Intern experience">Explore More</button>
-                </div>
-
-                <!-- AWS Academy – Data Engineering Intern -->
-                <div class="internship-card">
-                    <h3>AWS Academy – Data Engineering Intern</h3>
-                    <p>Sep 2023 – Nov 2023</p>
-                    <button type="button" class="btn-explore" data-modal="aws-internship" aria-label="Explore AWS Academy Data Engineering Intern experience">Explore More</button>
-                </div>
-
-                <!-- Google for Developers – Android Developer Intern -->
-                <div class="internship-card">
-                    <h3>Google for Developers – Android Developer Intern</h3>
-                    <p>Jan 2024 – Mar 2024</p>
-                    <button type="button" class="btn-explore" data-modal="google-internship" aria-label="Explore Google for Developers Android Developer Intern experience">Explore More</button>
+                    <div class="timeline-item reveal">
+                        <div class="timeline-dot" aria-hidden="true"></div>
+                        <div class="timeline-card">
+                            <span class="timeline-date">2022 – 2026</span>
+                            <h3>B.Tech in Computer Science &amp; Engineering — GITAM University</h3>
+                            <p>
+                                Core coursework in Data Structures, DBMS, Web Development, and Cloud Computing.
+                                Previously completed PUC at <strong>KVR Maruthi PU College</strong> (2020–2022, 84%) and schooling at
+                                <strong>Sri Ranga High School</strong> (2010–2020, 89%).
+                            </p>
+                        </div>
+                    </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Modals for Experience -->
-    <!-- SabbPe – Junior Developer -->
-    <div id="sabbpe-experience" class="modal" role="dialog" aria-modal="true" aria-labelledby="sabbpe-title">
+        <!-- Skills Section -->
+        <section id="skills" class="section">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="section-eyebrow">Capabilities</span>
+                    <h2>Technical Skills</h2>
+                    <p>Core technologies I use across backend, payment systems, full-stack web, AI/ML, and cloud.</p>
+                </div>
+
+                <div class="skills-grid">
+                    <div class="skill-card reveal">
+                        <h3><i class="fa-solid fa-code" aria-hidden="true"></i> Programming</h3>
+                        <div class="skill-badges">
+                            <span class="skill-badge"><i class="devicon-java-plain colored" aria-hidden="true"></i> Java</span>
+                            <span class="skill-badge"><img src="assets/icons/python.svg" alt="Python" class="skill-icon"> Python</span>
+                            <span class="skill-badge"><i class="devicon-c-plain colored" aria-hidden="true"></i> C</span>
+                            <span class="skill-badge"><i class="devicon-cplusplus-plain colored" aria-hidden="true"></i> C++</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-card reveal">
+                        <h3><i class="fa-solid fa-layer-group" aria-hidden="true"></i> Web &amp; Backend Development</h3>
+                        <div class="skill-badges">
+                            <span class="skill-badge"><i class="devicon-spring-plain colored" aria-hidden="true"></i> Spring Boot</span>
+                            <span class="skill-badge"><i class="fa-solid fa-exchange-alt" aria-hidden="true"></i> REST APIs</span>
+                            <span class="skill-badge"><i class="devicon-html5-plain colored" aria-hidden="true"></i> HTML</span>
+                            <span class="skill-badge"><i class="devicon-css3-plain colored" aria-hidden="true"></i> CSS</span>
+                            <span class="skill-badge"><i class="devicon-javascript-plain colored" aria-hidden="true"></i> JavaScript</span>
+                            <span class="skill-badge"><i class="devicon-react-original colored" aria-hidden="true"></i> React</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-card reveal">
+                        <h3><i class="fa-solid fa-brain" aria-hidden="true"></i> AI &amp; Data</h3>
+                        <div class="skill-badges">
+                            <span class="skill-badge"><i class="devicon-tensorflow-original colored" aria-hidden="true"></i> TensorFlow</span>
+                            <span class="skill-badge"><i class="devicon-opencv-plain colored" aria-hidden="true"></i> OpenCV</span>
+                            <span class="skill-badge"><img src="assets/icons/tableau.svg" alt="Tableau" class="skill-icon"> Tableau</span>
+                            <span class="skill-badge"><img src="assets/icons/powerbi.svg" alt="Power BI" class="skill-icon"> Power BI</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-card reveal">
+                        <h3><i class="fa-solid fa-cloud" aria-hidden="true"></i> Cloud, Databases &amp; Tools</h3>
+                        <div class="skill-badges">
+                            <span class="skill-badge"><i class="devicon-mysql-plain colored" aria-hidden="true"></i> MySQL</span>
+                            <span class="skill-badge"><i class="devicon-mongodb-plain colored" aria-hidden="true"></i> MongoDB</span>
+                            <span class="skill-badge"><img src="assets/icons/googlecloud.svg" alt="Google Cloud" class="skill-icon"> Google Cloud</span>
+                            <span class="skill-badge"><i class="devicon-amazonwebservices-original colored" aria-hidden="true"></i> AWS</span>
+                            <span class="skill-badge"><i class="devicon-git-plain colored" aria-hidden="true"></i> Git</span>
+                            <span class="skill-badge"><i class="devicon-github-original colored" aria-hidden="true"></i> GitHub</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Achievements Section -->
+        <section id="achievements" class="section section-alt">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="section-eyebrow">Highlights</span>
+                    <h2>Achievements &amp; Leadership</h2>
+                </div>
+
+                <div class="achievements-grid">
+                    <div class="achievement-card reveal">
+                        <div class="ach-icon"><i class="fa-brands fa-youtube" aria-hidden="true"></i></div>
+                        <h3>600K+ YouTube Subscribers</h3>
+                        <p>Built and scaled a monetized YouTube Shorts channel past <strong>600K+ subscribers</strong> through consistent content and audience analytics.</p>
+                    </div>
+
+                    <div class="achievement-card reveal">
+                        <div class="ach-icon"><i class="fa-solid fa-trophy" aria-hidden="true"></i></div>
+                        <h3>All India Hackathon — Team "Ekalavya"</h3>
+                        <p>Secured a top position in the <strong>All India Hackathon</strong> with team <strong>"Ekalavya"</strong> for an AI-based Multi-Class Crop Disease Detector.</p>
+                    </div>
+
+                    <div class="achievement-card reveal">
+                        <div class="ach-icon"><i class="fa-solid fa-certificate" aria-hidden="true"></i></div>
+                        <h3>Certified Technical Internships</h3>
+                        <p>Completed verified virtual internships with <strong>IBM SkillsBuild</strong>, <strong>AWS Academy</strong>, and <strong>Google for Developers</strong>.</p>
+                    </div>
+
+                    <div class="achievement-card reveal">
+                        <div class="ach-icon"><i class="fa-solid fa-people-group" aria-hidden="true"></i></div>
+                        <h3>Sports &amp; Event Coordinator</h3>
+                        <p>Served as a <strong>Student Coordinator</strong> for college-level sports events, leading planning, scheduling, and team operations.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <div class="container contact-grid">
+                <div class="contact-info reveal">
+                    <span class="section-eyebrow">Get In Touch</span>
+                    <h2>Let's build something together.</h2>
+                    <p>
+                        Open to backend, payment systems, and full-stack software engineering opportunities or collaborations.
+                        Reach out directly or send a message using the form.
+                    </p>
+
+                    <div class="contact-actions">
+                        <button type="button" class="btn btn-secondary" id="copy-email-btn" data-email="deekshithdeekshith439@gmail.com" aria-label="Copy email address deekshithdeekshith439@gmail.com">
+                            <i class="fa-regular fa-copy" aria-hidden="true"></i>
+                            <span id="copy-email-text">deekshithdeekshith439@gmail.com</span>
+                        </button>
+                    </div>
+
+                    <div class="contact-socials">
+                        <a href="https://github.com/DEEKSHITH439" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
+                            <i class="fa-brands fa-github" aria-hidden="true"></i> GitHub
+                        </a>
+                        <a href="https://www.linkedin.com/in/deekshith-k-b-b2a40025b/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
+                            <i class="fa-brands fa-linkedin" aria-hidden="true"></i> LinkedIn
+                        </a>
+                    </div>
+                </div>
+
+                <form action="https://formsubmit.co/deekshithdeekshith439@gmail.com" method="POST" class="contact-form reveal" id="contact-form">
+                    <div class="form-group">
+                        <label for="contact-name">Name</label>
+                        <input id="contact-name" type="text" name="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="contact-email">Email</label>
+                        <input id="contact-email" type="email" name="email" placeholder="you@example.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="contact-message">Message</label>
+                        <textarea id="contact-message" name="message" rows="5" placeholder="Tell me about your project or opportunity..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">
+                        Send Message <i class="fa-regular fa-paper-plane" aria-hidden="true"></i>
+                    </button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>&copy; <span id="footer-year">2026</span> Deekshith K B · Bengaluru, India</p>
+            <a href="#top" aria-label="Back to top">Back to top <i class="fa-solid fa-arrow-up" aria-hidden="true"></i></a>
+        </div>
+    </footer>
+
+    <!-- Featured Project Detail Modals -->
+    <div id="modal-kavach-vaani" class="modal" role="dialog" aria-modal="true" aria-labelledby="title-kavach-vaani">
         <div class="modal-content">
-            <button type="button" class="close" aria-label="Close SabbPe Junior Developer modal">&times;</button>
-            <h2 id="sabbpe-title">SabbPe – Junior Developer</h2>
-            <p><strong>Location:</strong> Bengaluru | <strong>Role:</strong> Junior Developer</p>
-            <p>
-                Contributing to backend, payment, and full-stack software development, building reliable APIs and
-                database-driven services.
-            </p>
-            <h4>Key Contributions:</h4>
+            <button type="button" class="modal-close" aria-label="Close Kavach Vaani modal">&times;</button>
+            <span class="tier-badge">Featured Project</span>
+            <h2 id="title-kavach-vaani">Kavach Vaani</h2>
+            <p>AI-powered safety and voice-assisted protection system designed for rapid alert generation and intelligent response.</p>
+            <h4>Highlights</h4>
             <ul>
-                <li>Developing backend services and REST APIs using Java and Spring Boot.</li>
-                <li>Designing and maintaining relational data models in MySQL.</li>
-                <li>Collaborating with cross-functional teams on full-stack features and code quality using Git/GitHub.</li>
+                <li>Voice-triggered safety workflow for fast assistance.</li>
+                <li>AI-driven processing for reliable alert handling.</li>
+                <li>Modular Python architecture for extensibility.</li>
             </ul>
+            <a href="https://github.com/DEEKSHITH439/kavach-vaani" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                <i class="fa-brands fa-github" aria-hidden="true"></i> View on GitHub
+            </a>
         </div>
     </div>
 
-    <!-- IBM SkillsBuild – AI/ML Intern -->
-    <div id="ibm-internship" class="modal" role="dialog" aria-modal="true" aria-labelledby="ibm-title">
+    <div id="modal-reptileguard" class="modal" role="dialog" aria-modal="true" aria-labelledby="title-reptileguard">
         <div class="modal-content">
-            <button type="button" class="close" aria-label="Close IBM SkillsBuild modal">&times;</button>
-            <h2 id="ibm-title">IBM SkillsBuild – AI/ML Intern</h2>
-            <p><strong>Duration:</strong> Oct 2024 – Nov 2024</p>
-            <p>
-                Completed an AI/ML internship under IBM SkillsBuild, gaining hands-on experience in data analysis
-                and machine learning model development.
-            </p>
-            <h4>Key Contributions:</h4>
+            <button type="button" class="modal-close" aria-label="Close ReptileGuard modal">&times;</button>
+            <span class="tier-badge">Featured Project</span>
+            <h2 id="title-reptileguard">ReptileGuard</h2>
+            <p>Computer vision detection system built to identify reptiles in real time and trigger early safety alerts.</p>
+            <h4>Highlights</h4>
             <ul>
-                <li>Developed machine learning models for predictive analytics.</li>
-                <li>Worked on real-world AI applications.</li>
-                <li>Enhanced skills in data analysis and ML pipelines.</li>
+                <li>Real-time frame analysis using OpenCV and deep learning.</li>
+                <li>Designed for outdoor &amp; agricultural safety monitoring.</li>
+                <li>Fast inference pipeline for timely notifications.</li>
             </ul>
-            <h4>Certificate:</h4>
-            <a href="https://drive.google.com/file/d/1IclSvkYKMpmHnZkH06oSXETEfE-O7icX/view?usp=sharing" class="btn" target="_blank" rel="noopener noreferrer">View Certificate</a>
+            <a href="https://github.com/DEEKSHITH439/ReptileGuard" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                <i class="fa-brands fa-github" aria-hidden="true"></i> View on GitHub
+            </a>
         </div>
     </div>
 
-    <!-- AWS Academy – Data Engineering Intern -->
-    <div id="aws-internship" class="modal" role="dialog" aria-modal="true" aria-labelledby="aws-title">
+    <div id="modal-object-detector" class="modal" role="dialog" aria-modal="true" aria-labelledby="title-object-detector">
         <div class="modal-content">
-            <button type="button" class="close" aria-label="Close AWS Academy modal">&times;</button>
-            <h2 id="aws-title">AWS Academy – Data Engineering Intern</h2>
-            <p><strong>Duration:</strong> Sep 2023 – Nov 2023</p>
-            <p>
-                Successfully completed a 10-week virtual internship focused on Data Engineering with AWS Academy,
-                covering cloud-based data management and ETL processes.
-            </p>
-            <h4>Key Contributions:</h4>
+            <button type="button" class="modal-close" aria-label="Close Real-Time Object Detector modal">&times;</button>
+            <span class="tier-badge">Featured Project</span>
+            <h2 id="title-object-detector">Real-Time Object Detector</h2>
+            <p>Live video stream object identification and tracking system powered by TensorFlow, OpenCV, and YOLO/Faster R-CNN.</p>
+            <h4>Highlights</h4>
             <ul>
-                <li>Worked with data pipelines and ETL processes.</li>
-                <li>Gained expertise in cloud-based data management.</li>
-                <li>Developed projects using AWS tools and services.</li>
+                <li>Real-time multi-object detection and tracking.</li>
+                <li>Optimized for low-latency video processing.</li>
+                <li>Applicable to surveillance and automation workflows.</li>
             </ul>
-            <h4>Certificate:</h4>
-            <a href="https://drive.google.com/file/d/1DdCVGj5qaKvmOueYiFXuNfJamBQoBazv/view?usp=sharing" class="btn" target="_blank" rel="noopener noreferrer">View Certificate</a>
+            <a href="https://github.com/DEEKSHITH439/Real-time-obj-det-main" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                <i class="fa-brands fa-github" aria-hidden="true"></i> View on GitHub
+            </a>
         </div>
     </div>
 
-    <!-- Google for Developers – Android Developer Intern -->
-    <div id="google-internship" class="modal" role="dialog" aria-modal="true" aria-labelledby="google-title">
+    <div id="modal-fringfacts" class="modal" role="dialog" aria-modal="true" aria-labelledby="title-fringfacts">
         <div class="modal-content">
-            <button type="button" class="close" aria-label="Close Google for Developers modal">&times;</button>
-            <h2 id="google-title">Google for Developers – Android Developer Intern</h2>
-            <p><strong>Duration:</strong> Jan 2024 – Mar 2024</p>
-            <p>
-                Completed a 10-week virtual internship in Android Development under the India Edu Program,
-                gaining hands-on experience in mobile app development.
-            </p>
-            <h4>Key Contributions:</h4>
+            <button type="button" class="modal-close" aria-label="Close Fringfacts Dashboard modal">&times;</button>
+            <span class="tier-badge">Featured Project</span>
+            <h2 id="title-fringfacts">Fringfacts Dashboard</h2>
+            <p>Interactive analytics dashboard for exploring structured insights, metrics, and visual reporting.</p>
+            <h4>Highlights</h4>
             <ul>
-                <li>Built and optimized Android applications.</li>
-                <li>Worked with Android Studio and Jetpack components.</li>
-                <li>Gained expertise in UI/UX design and app performance tuning.</li>
+                <li>Clean, responsive dashboard layout for data exploration.</li>
+                <li>Structured metric cards and interactive views.</li>
+                <li>Built for clarity and fast decision-making.</li>
             </ul>
-            <h4>Certificate:</h4>
-            <a href="https://drive.google.com/file/d/1Fxv4x-7AdV1eh-dYtkFIkbb-E0iavxPS/view?usp=sharing" class="btn" target="_blank" rel="noopener noreferrer">View Certificate</a>
+            <a href="https://github.com/DEEKSHITH439/-fringfacts-dashboard" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                <i class="fa-brands fa-github" aria-hidden="true"></i> View on GitHub
+            </a>
         </div>
     </div>
-
-    <!-- Achievements Section -->
-    <section id="achievements" class="section">
-        <div class="container">
-            <h2>Achievements &amp; Activities</h2>
-            <div class="achievements-grid">
-                <!-- YouTube Growth -->
-                <div class="achievement-card">
-                    <h3>YouTube Growth</h3>
-                    <p>Built a successful YouTube Shorts channel with <strong>600K+ subscribers</strong> and successfully monetized the channel.</p>
-                </div>
-
-                <!-- Hackathon Participation -->
-                <div class="achievement-card">
-                    <h3>Hackathon Participation</h3>
-                    <p>Secured a top position in the <strong>All India Hackathon</strong> with my team <strong>"Ekalavya"</strong> for developing an AI-based <strong>Multi-Class Crop Disease Detector</strong>.</p>
-                </div>
-
-                <!-- Student Coordinator -->
-                <div class="achievement-card">
-                    <h3>Student Coordinator</h3>
-                    <p>Served as a <strong>Student Coordinator</strong> for college-level sports events, contributing to event organization and management.</p>
-                </div>
-
-                <!-- Technical Internships -->
-                <div class="achievement-card">
-                    <h3>Technical Internships</h3>
-                    <p>Completed virtual internships at <strong>IBM SkillsBuild</strong>, <strong>AWS Academy</strong>, and <strong>Google for Developers</strong>, gaining hands-on experience in AI, data engineering, and Android development.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="section bg-light">
-        <div class="container">
-            <h2>Contact Me</h2>
-            <p>Open to new projects and collaborations. Feel free to reach out with any inquiries or opportunities.</p>
-            <form action="https://formsubmit.co/deekshithdeekshith439@gmail.com" method="POST" id="contact-form">
-                <input type="text" name="name" placeholder="Your Name" aria-label="Your Name" required>
-                <input type="email" name="email" placeholder="Your Email" aria-label="Your Email" required>
-                <textarea name="message" placeholder="Your Message" rows="5" aria-label="Your Message" required></textarea>
-                <button type="submit" aria-label="Send Message">Send Message</button>
-            </form>
-        </div>
-    </section>
 
     <script src="script.js"></script>
 </body>
