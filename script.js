@@ -194,6 +194,12 @@
             if (!targetEl) return;
             event.preventDefault();
             targetEl.scrollIntoView({ behavior: prefersReducedMotion ? 'auto' : 'smooth' });
+            if (anchor.id === 'freelance-inquiry-btn') {
+                const nameInput = document.getElementById('contact-name');
+                if (nameInput) {
+                    setTimeout(() => nameInput.focus({ preventScroll: true }), 350);
+                }
+            }
             if (window.location.hash) {
                 history.replaceState(null, '', window.location.pathname + window.location.search);
             }

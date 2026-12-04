@@ -1043,3 +1043,57 @@ a {
         transform: none;
     }
 }
+
+
+/* ==========================================================================
+   Freelance Section
+   ========================================================================== */
+.freelance-banner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: 1.6rem 1.85rem;
+    margin-bottom: 1.75rem;
+    box-shadow: var(--shadow-sm);
+}
+
+.freelance-banner p {
+    margin: 0;
+    max-width: 680px;
+}
+
+.freelance-offerings {
+    margin-bottom: 1.75rem;
+}
+
+.freelance-details-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.25rem;
+}
+
+.freelance-workflow,
+.freelance-checklist {
+    margin: 0;
+    padding-left: 1.2rem;
+    color: var(--text-muted);
+    display: flex;
+    flex-direction: column;
+    gap: 0.55rem;
+}
+
+.freelance-workflow {
+    list-style: none;
+    padding-left: 0;
+}
+
+@media (max-width: 760px) {
+    .freelance-banner {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
