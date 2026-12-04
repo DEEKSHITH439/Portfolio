@@ -602,6 +602,7 @@ a {
 .projects-grid {
     display: grid;
     gap: 1.25rem;
+    align-items: stretch;
 }
 
 .featured-grid {
