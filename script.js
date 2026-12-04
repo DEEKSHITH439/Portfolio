@@ -199,4 +199,25 @@
             }
         });
     });
+
+    // 9. Contact Form Validation & Duplicate-Submission Guard
+    const contactForm = document.getElementById('contact-form');
+    const contactSubmit = document.getElementById('contact-submit');
+    const formStatus = document.getElementById('form-status');
+    if (contactForm && contactSubmit && formStatus) {
+        contactForm.addEventListener('submit', (event) => {
+            if (!contactForm.checkValidity()) {
+                event.preventDefault();
+                formStatus.textContent = 'Please fill out all required fields with a valid email.';
+                return;
+            }
+            if (contactSubmit.disabled) {
+                event.preventDefault();
+                return;
+            }
+            contactSubmit.disabled = true;
+            contactSubmit.textContent = 'Sending...';
+            formStatus.textContent = 'Submitting your message...';
+        });
+    }
 })();
